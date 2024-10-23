@@ -1,4 +1,5 @@
 # White Paper: iM (Internet Messaging)
+version #0.1
 
 ## Introduction
 
